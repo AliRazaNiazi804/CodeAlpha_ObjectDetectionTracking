@@ -2,6 +2,20 @@
 
 A Python computer-vision desktop application for experimenting with detection in webcam and video input.
 
+## Visual workflow
+
+```mermaid
+flowchart TD
+    A["Choose webcam or video file"] --> B["Read video frames"]
+    B --> C["Select processing method"]
+    C --> D["Haar Cascade detection"]
+    C --> E["Edge detection"]
+    D --> F["Draw visual indicators"]
+    E --> F
+    F --> G["Display processed frame"]
+    G --> B
+```
+
 ## Features
 
 - Select a webcam or a video file as input.
