@@ -4,17 +4,9 @@ A Python computer-vision desktop application for experimenting with detection in
 
 ## Visual workflow
 
-```mermaid
-flowchart TD
-    A["Choose webcam or video file"] --> B["Read video frames"]
-    B --> C["Select processing method"]
-    C --> D["Haar Cascade detection"]
-    C --> E["Edge detection"]
-    D --> F["Draw visual indicators"]
-    E --> F
-    F --> G["Display processed frame"]
-    G --> B
-```
+![Object Detection workflow](assets/object-detection-workflow.svg)
+
+*Workflow diagram of video input, frame processing, and the available classical vision methods.*
 
 ## Features
 
@@ -56,6 +48,7 @@ Allow camera access if using a webcam. Detection results depend on lighting, cam
 - `object_detection.py` — application source
 - `requirements.txt` — dependency list
 - `QUICK_START.md` — additional setup notes
+- `assets/object-detection-workflow.svg` — workflow diagram
 
 ## Scope and limitations
 
