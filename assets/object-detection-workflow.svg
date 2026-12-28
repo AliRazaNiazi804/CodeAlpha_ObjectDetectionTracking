@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<title>OpenCV object detection and video processing workflow</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101f35"/><stop offset="1" stop-color="#183d55"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#000" flood-opacity=".3"/></filter><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7dd3fc"/></marker><style>.h{font:700 34px Arial;fill:#f0f9ff}.sub{font:17px Arial;fill:#bae6fd}.n{filter:url(#s);stroke:#7dd3fc;stroke-width:2}.t{font:700 20px Arial;fill:white;text-anchor:middle}.st{font:15px Arial;fill:#e0f2fe;text-anchor:middle}.e{stroke:#7dd3fc;stroke-width:3;fill:none;marker-end:url(#m)}</style></defs>
+<rect width="1200" height="760" rx="28" fill="url(#bg)"/><text x="600" y="62" class="h" text-anchor="middle">Object Detection &amp; Video Processing</text><text x="600" y="94" class="sub" text-anchor="middle">Python • OpenCV • Tkinter • classical computer vision</text>
+<path class="e" d="M600 190V235M600 320V365M600 450V495M600 580V625"/>
+<rect class="n" x="380" y="115" width="440" height="75" rx="18" fill="#075985"/><text class="t" x="600" y="148">Choose Video Source</text><text class="st" x="600" y="173">Webcam or video file</text>
+<rect class="n" x="380" y="235" width="440" height="85" rx="18" fill="#164e63"/><text class="t" x="600" y="270">Read Video Frames</text><text class="st" x="600" y="296">OpenCV captures frames one by one</text>
+<rect class="n" x="380" y="365" width="440" height="85" rx="18" fill="#075985"/><text class="t" x="600" y="400">Select Processing Method</text><text class="st" x="600" y="426">Choose one of the available approaches</text>
+<path class="e" d="M500 450V485H280V520M700 450V485H920V520"/>
+<rect class="n" x="80" y="520" width="400" height="95" rx="18" fill="#164e63"/><text class="t" x="280" y="557">Haar Cascade</text><text class="st" x="280" y="584">Classical object / face detection</text>
+<rect class="n" x="720" y="520" width="400" height="95" rx="18" fill="#164e63"/><text class="t" x="920" y="557">Edge Detection</text><text class="st" x="920" y="584">Image edge-processing alternative</text>
+<path class="e" d="M280 615V650H600M920 615V650H600V675"/>
+<rect class="n" x="380" y="675" width="440" height="65" rx="18" fill="#075985"/><text class="t" x="600" y="714">Draw Indicators &amp; Display Frame</text>
+</svg>
