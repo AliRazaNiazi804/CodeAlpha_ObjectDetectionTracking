@@ -2,6 +2,12 @@
 
 A Python computer-vision desktop application for experimenting with detection in webcam and video input.
 
+## UI / UX preview
+
+![Object Detection desktop UI preview](assets/object-detection-ui-preview.svg)
+
+*Conceptual desktop UI preview based on the Tkinter controls and video display in the source code. The camera frame is illustrative, not a captured detection result.*
+
 ## Visual workflow
 
 ![Object Detection workflow](assets/object-detection-workflow.svg)
@@ -49,6 +55,7 @@ Allow camera access if using a webcam. Detection results depend on lighting, cam
 - `requirements.txt` — dependency list
 - `QUICK_START.md` — additional setup notes
 - `assets/object-detection-workflow.svg` — workflow diagram
+- `assets/object-detection-ui-preview.svg` — conceptual UI preview
 
 ## Scope and limitations
 
